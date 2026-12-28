@@ -1,0 +1,12 @@
+{
+  "name": "jackson-fabrica",
+  "description": "Configuração pessoal do Claude Code",
+  "owner": { "name": "Jackson" },
+  "plugins": [
+    {
+      "name": "fabrica",
+      "source": "./",
+      "description": "Fábrica de software com agentes, tarefas revisáveis e regras de código limpo"
+    }
+  ]
+}
